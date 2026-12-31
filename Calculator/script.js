@@ -54,7 +54,7 @@ switch(selectedOperator){
     break;
 }
 switch(selectedOperator){
-    case"*":
+    case"*":ii
     ans= numOne*numTwo;
     break;
 }
